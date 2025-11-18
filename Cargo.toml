@@ -23,9 +23,9 @@ serde1 = { version = "1", optional = true, package = "serde" }
 macro = ["mime-macro", "proc-macro-hack"]
 # "serde1" optional support
 
-[workspace]
-members = [
-    "./",
-    "mime-macro",
-    "mime-parse",
-]
+#[workspace]
+# members = [
+#     "./",
+#     "mime-macro",
+#     "mime-parse",
+# ]
